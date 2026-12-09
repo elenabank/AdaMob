@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# OS
+.DS_Store
+
+# Project data: only the preprocessed Foursquare NYC inputs are shipped
+# (see README.md). Raw data, model checkpoints and results are not.
+Data/*
+!Data/Foursquare_NYC/
+Data/Foursquare_NYC/*
+!Data/Foursquare_NYC/raw/
+Data/Foursquare_NYC/raw/*
+!Data/Foursquare_NYC/raw/train.csv
+!Data/Foursquare_NYC/raw/test.csv
+!Data/Foursquare_NYC/raw/train_orig_latlon.csv
+!Data/Foursquare_NYC/raw/test_orig_latlon.csv
+!Data/Foursquare_NYC/mappings/
+Data/Foursquare_NYC/mappings/*
+!Data/Foursquare_NYC/mappings/user_to_idx.pkl
+!Data/Foursquare_NYC/mappings/geohash_neighbors.csv
+!Data/Foursquare_NYC/mappings/wv_key_to_index_orig.pkl
+!Data/Foursquare_NYC/mappings/wv_index_to_key_orig.pkl
+!Data/Foursquare_NYC/embeddings/
+Data/Foursquare_NYC/embeddings/*
+!Data/Foursquare_NYC/embeddings/embeddings_orig.pt

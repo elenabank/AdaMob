@@ -1,0 +1,5 @@
+# Only needed for ScaleTUL (Generalizability/ScaleTUL), which requires an NVIDIA GPU and the
+# CUDA toolkit (nvcc) to build mamba-ssm; not installed in the Docker images.
+# Install after requirements.txt with: pip install --no-build-isolation -r requirements-gpu.txt
+mamba-ssm==2.3.2.post1
+einops==0.8.2

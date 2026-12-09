@@ -1,0 +1,22 @@
+{
+    "experiment_name": "adamob_trajectories_random_run3",
+    "debug": false,
+    "perturbation_variant": "beam_search",
+    "selection_strategy": "random",
+    "anonymity_set_size": 7,
+    "alpha": 1.0,
+    "k_percent": 20,
+    "beam_width": 10,
+    "max_depth": 10,
+    "max_candidates_per_loc": 30,
+    "perturbation_workers": 8,
+    "entropy_target_frac": 0.8,
+    "passing_criterion": "mean_entropy",
+    "max_iterations": 30,
+    "batch_size": 16,
+    "lr": 0.002,
+    "num_epochs": 20,
+    "hidden_dim": 256,
+    "dropout": 0.5,
+    "padding_token": "__PAD__"
+}
